@@ -1,0 +1,15 @@
+{
+  "name": "flippergenie",
+  "description": "FlipperGenie plugin for Claude: resale valuation and inventory.",
+  "owner": {
+    "name": "FlipperGenie",
+    "email": "support@flippergenie.com"
+  },
+  "plugins": [
+    {
+      "name": "flippergenie",
+      "source": "./",
+      "description": "Value secondhand finds from marketplace comparables, write and audit listing copy, and keep resale inventory, sales and profit in FlipperGenie."
+    }
+  ]
+}

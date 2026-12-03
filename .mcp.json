@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flippergenie": {
+      "type": "http",
+      "url": "https://www.flippergenie.com/api/mcp"
+    }
+  }
+}

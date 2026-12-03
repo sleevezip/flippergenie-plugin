@@ -1,0 +1,25 @@
+{
+  "name": "flippergenie",
+  "displayName": "FlipperGenie",
+  "version": "1.1.0",
+  "description": "Value secondhand finds from marketplace comparables, write and audit listing copy, and keep resale inventory, sales and profit in FlipperGenie.",
+  "author": {
+    "name": "FlipperGenie",
+    "email": "support@flippergenie.com",
+    "url": "https://www.flippergenie.com/"
+  },
+  "homepage": "https://www.flippergenie.com/",
+  "license": "MIT",
+  "keywords": [
+    "resale",
+    "inventory",
+    "secondhand",
+    "valuation",
+    "reselling"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.flippergenie.com/help/connect",
+  "supportUrl": "https://www.flippergenie.com/contact",
+  "privacyPolicyUrl": "https://www.flippergenie.com/privacy",
+  "termsOfServiceUrl": "https://www.flippergenie.com/terms"
+}
