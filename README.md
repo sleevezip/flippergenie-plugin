@@ -28,7 +28,3 @@ Item photos are added on the FlipperGenie website. Full instructions: https://ww
 ## Privacy and support
 
 The connector reads and writes only the workspace you connected. It does not publish marketplace listings, charge buyers or transfer money. Privacy policy: https://www.flippergenie.com/privacy. Support: https://www.flippergenie.com/contact
-
-## Source layout (in the FlipperGenie repository)
-
-This repository (`sleevezip/flippergenie-plugin`) is a generated distribution mirror of FlipperGenie (`sleevezip/flippergenie`); do not edit files here directly. In the main repository, `plugin/skills/` holds the skills (`resale-valuation`, `listing-writer`, `listing-quality-audit`) and `plugin/openai-test-cases.json` holds the ChatGPT review cases. `npm run plugin:build` generates both packages into `artifacts/plugins/`, and `npm run plugin:sync-claude -- --push` syncs this repository from `main`.
