@@ -9,7 +9,7 @@
     {
       "name": "flippergenie",
       "source": "./",
-      "description": "Value secondhand finds from marketplace comparables, write and audit listing copy, and keep resale inventory, sales and profit in FlipperGenie."
+      "description": "Value secondhand finds from marketplace comparables, write and audit listing copy, and add, update, delete (to Trash), and track resale inventory, sales and profit in FlipperGenie."
     }
   ]
 }
