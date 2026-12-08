@@ -1,8 +1,8 @@
 {
   "name": "flippergenie",
   "displayName": "FlipperGenie",
-  "version": "1.2.0",
-  "description": "Value secondhand finds from marketplace comparables, write and audit listing copy, and add, update, delete (to Trash), and track resale inventory, sales and profit in FlipperGenie.",
+  "version": "1.2.1",
+  "description": "Inventory and bookkeeping for secondhand resellers: add, update, delete (to Trash) and track resale stock, sales and profit in FlipperGenie, research resale value, and write and audit listing copy.",
   "author": {
     "name": "FlipperGenie",
     "email": "support@flippergenie.com",
