@@ -2,8 +2,7 @@
   "name": "flippergenie",
   "description": "FlipperGenie plugin for Claude: resale valuation and inventory.",
   "owner": {
-    "name": "FlipperGenie",
-    "email": "support@flippergenie.com"
+    "name": "FlipperGenie"
   },
   "plugins": [
     {

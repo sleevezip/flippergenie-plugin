@@ -9,7 +9,7 @@
 | **FlipperGenie (saved `listingText`)** | **60 chars** | 10,000 chars | 20 | `New/sealed`, `Like new`, `Very good`, `Good`, `Fair`, `Poor` | Plain text only; concise identifying title (`titleNamingInstructions`); literal `• ` bullets; separate `conditionNote` (1–3 sentences); no price or shipping terms in description. |
 | **Vinted** | **100 chars** (front-load 40–60) | **2,000 chars** | **20** | Apparel: `New with tags`, `New without tags`, `Very good`, `Good`, `Satisfactory` (`Needs repair` electronics) | No stock photos; no cover collages; no watermarks; no unrelated brand names/hashtags; no other-platform mentions; delete-and-relist prohibited; parcel size required (`Small` ≤0.5 kg, `Medium` ≤1 kg, `Large` ≤2 kg). |
 | **Marktplaats (`NL`)** | **60 chars** | Uncapped (**160 chars** = snippet) | **24** (≤4 MB JPG/PNG) | `Nieuw`, `Zo goed als nieuw`, `Gebruikt` | 1 item per ad; no duplicate free ads; no external links in free ads; avoid ALL CAPS; include 1 natural local synonym. |
-| **2dehands / 2ememain (`BE`)** | **60 chars** | Unverified (keep concise) | **24** (JPG/PNG) | Local `NL`/`FR` grades | `NL` copy on `2dehands.be`, `FR` copy on `2ememain.be`; 1 item/lot per ad; no duplicates. |
+| **2dehands / 2ememain (`BE`)** | **60 chars** | Unverified (keep concise) | **24** (JPG/PNG) | Local `NL`/`FR` grades | `NL` copy on 2dehands, `FR` copy on 2ememain; 1 item/lot per ad; no duplicates. |
 | **Kleinanzeigen (`DE`)** | **65 chars** (private) | **4,000 chars** (90-char preview) | **20** | `Neu`, `Wie neu`, `Sehr gut`, `Gut`, `In Ordnung`, `Defekt` | Private monthly free-ad cap applies; commercial selling requires a separate commercial account with statutory notices. |
 | **Leboncoin (`FR`)** | **50–100 chars** (aim 50–60) | **10,000 chars** | **20** | `Neuf`, `Très bon état`, `Bon état`, `État satisfaisant` | No reused photos across ads; no links/phones/emails; no keyword stuffing. |
 | **Wallapop (`ES/IT/PT`)** | ~50–60 rec. | **650 chars** (tightest cap) | **10** free | `Nuevo`, `Como nuevo`, `Bueno`, `Aceptable` | Very concise description required; free active listing cap applies. |
@@ -45,7 +45,7 @@
 | Prohibition Scope | Items Prohibited | Official Source / Basis |
 | :--- | :--- | :--- |
 | **Product safety (all platforms)** | Used baby car seats & bases, used helmets, drop-side or pre-2011 cribs, crib bumpers/inclined sleepers, used mattresses, recalled goods | CPSC Resellers Guide, NARTS, EU Safety Gate / GPSR |
-| **Vinted (`EU`/`UK`)** | Opened/used/expired cosmetics, sharp knives and pointed blades (incl. kitchen knives and craft scissors), batteries >100 Wh or swollen batteries, jailbroken/blacklisted devices, SIM cards, stock photos | Vinted Catalogue Rules (`vinted.com/catalog-rules`, `vinted.co.uk/catalog-rules`) |
+| **Vinted (`EU`/`UK`)** | Opened/used/expired cosmetics, sharp knives and pointed blades (incl. kitchen knives and craft scissors), batteries >100 Wh or swollen batteries, jailbroken/blacklisted devices, SIM cards, stock photos | Vinted Catalogue Rules (EU and UK sites) |
 | **Etsy (Global)** | Any item <20 years old listed as Vintage; **ivory regardless of age** (even pre-1947 antiques) | Etsy Vintage Policy & Etsy Prohibited Items Policy |
 | **EU general / IP law** | Counterfeits/"replicas" (all platforms); ivory without pre-1947 worked-antique proof (where permitted by platform); "no returns/warranty" claims on commercial EU B2C distance sales | EU Ivory Guidance, EU Directive 2011/83/EU & 2019/771 |
 
