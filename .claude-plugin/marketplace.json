@@ -1,6 +1,6 @@
 {
   "name": "flippergenie",
-  "description": "FlipperGenie plugin for Claude: resale valuation and inventory.",
+  "description": "FlipperGenie plugin for Claude: resale valuation, sourcing decisions, inventory and sale reviews, and listing tools.",
   "owner": {
     "name": "FlipperGenie"
   },
@@ -8,7 +8,7 @@
     {
       "name": "flippergenie",
       "source": "./",
-      "description": "Inventory and bookkeeping for secondhand resellers: add, update, delete (to Trash) and track resale stock, sales and profit in FlipperGenie, research resale value, and write and audit listing copy."
+      "description": "Inventory and bookkeeping for secondhand resellers: assess max buy prices and offers, research resale value, track and review stock, record and reconcile completed sales, and write or audit listing copy."
     }
   ]
 }

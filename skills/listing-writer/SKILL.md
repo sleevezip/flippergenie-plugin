@@ -1,13 +1,13 @@
 ---
 name: listing-writer
-description: Write, rewrite, translate, or tailor policy-safe secondhand marketplace listing copy for FlipperGenie and platforms such as eBay, Vinted, Marktplaats, 2dehands, Kleinanzeigen, Leboncoin, Wallapop, Etsy, Depop, or Poshmark. Use when the user asks for standalone listing copy, localized listingText updates, or platform-adapted titles, descriptions, condition notes, and tags. Read-only unless the user explicitly asks to save changes. For new purchase entry or price research use resale-valuation; for scoring or diagnosing an existing listing use listing-quality-audit. Never publishes listings directly, never runs automation or bots, and never invents measurements, prices, testing results, or authenticity.
+description: Write, rewrite, translate, or tailor policy-safe secondhand marketplace listing copy for FlipperGenie and platforms such as eBay, Vinted, Marktplaats, 2dehands, Kleinanzeigen, Leboncoin, Wallapop, Etsy, Depop, or Poshmark. Use when the user asks for standalone listing copy, localized listingText updates, or platform-adapted titles, descriptions, condition notes, and tags. Read-only unless the user explicitly asks to save changes. Hand off price research and purchase entry to resale-valuation, buy ceilings and offers to sourcing-assessment, listing scoring to listing-quality-audit, aged stock markdowns to inventory-review, and completed sales to sale-review. Never publishes listings directly, never runs automation or bots, and never invents measurements, prices, testing results, or authenticity.
 ---
 
 # Writing marketplace listings with FlipperGenie
 
 Turn verified item facts into clear, search-led, policy-safe listing copy for FlipperGenie and resale marketplaces. FlipperGenie prepares copy for the user to paste; it never publishes listings directly.
 
-- **Skill boundaries:** Use `resale-valuation` for price research and new-purchase entry (`add_items`). Use `listing-quality-audit` for read-only ad scoring and stall diagnosis. Use this skill for standalone drafting, rewrites, localization, and platform tailoring.
+- **Skill boundaries:** Use `resale-valuation` for price research and new-purchase entry (`add_items`), `sourcing-assessment` for buy ceilings, channel comparisons, or buyer offers, `listing-quality-audit` for read-only ad scoring and stall diagnosis, `inventory-review` for aged unsold stock and markdown reviews, and `sale-review` for completed sales and performance reviews. Use this skill for standalone drafting, rewrites, localization, and platform tailoring.
 
 ## 1. Gather only verified facts
 

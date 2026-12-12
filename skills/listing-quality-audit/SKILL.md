@@ -1,13 +1,13 @@
 ---
 name: listing-quality-audit
-description: Audit secondhand marketplace listings for visibility, conversion, policy compliance, and dispute risk using FlipperGenie's 100-point rubric. Use when the user asks if an ad or listing is good or bad, wants to review saved FlipperGenie items before posting, asks why an unsold listing is not getting views or sales, or wants prioritized listing fixes. Read-only by default; never modifies inventory unless the user explicitly asks to apply fixes. Hand off standalone rewrites to listing-writer and price research to resale-valuation. Never runs bots, auto-relists on Vinted, or invents valuation prices or marketplace fees.
+description: Audit secondhand marketplace listings for visibility, conversion, policy compliance, and dispute risk using FlipperGenie's 100-point rubric. Use when the user asks if an ad or listing is good or bad, wants to review saved FlipperGenie items before posting, asks why an unsold listing is not getting views or sales, or wants prioritized listing fixes. Read-only by default; never modifies inventory unless the user explicitly asks to apply fixes. Hand off standalone rewrites to listing-writer, price research to resale-valuation, buy ceilings and offers to sourcing-assessment, portfolio-wide aged stock and markdown reviews to inventory-review, and completed sales to sale-review. Never runs bots, auto-relists on Vinted, or invents valuation prices or marketplace fees.
 ---
 
 # Auditing listing quality with FlipperGenie
 
 Score a pasted marketplace draft or saved FlipperGenie item on an evidence-backed 100-point rubric, catch policy takedown or dispute blockers early, and diagnose stalled listings.
 
-- **Skill boundaries:** This skill is **read-only by default**. Hand off full copy generation/rewriting to `listing-writer` and price/comparables research to `resale-valuation`.
+- **Skill boundaries:** This skill is **read-only by default**. Hand off full copy generation/rewriting to `listing-writer`, price/comparables research to `resale-valuation`, buy/channel/offer math to `sourcing-assessment`, portfolio-wide aged stock and markdown filtering to `inventory-review`, and completed sales or period reviews to `sale-review`.
 
 ## 1. Load and run the deterministic audit safely
 
