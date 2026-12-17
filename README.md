@@ -22,19 +22,12 @@ Every tool runs strictly inside the single FlipperGenie workspace you authorize 
 
 ## Setup
 
-1. Create a FlipperGenie account and workspace at https://www.flippergenie.com and enable chat access in Settings.
-2. Install this plugin. In Claude chat: Customize → Plugins → Add → Add marketplace, and enter `sleevezip/flippergenie-plugin`. In Claude Code:
-
-   ```
-   /plugin install flippergenie --marketplace sleevezip/flippergenie-plugin
-   ```
-
-   Then open the plugin's Connectors tab and connect FlipperGenie. Sign in with your email code and choose Allow.
-
+1. Create a FlipperGenie account and workspace on the FlipperGenie website (this plugin's homepage) and turn on chat access in Settings.
+2. Add this plugin from the Claude plugin directory. Then open the plugin's Connectors tab and connect FlipperGenie. Sign in with your email code and choose Allow.
 3. In a chat, try: "What can I pay for a used Switch game that sells for 35, with 5 in costs and a 12 profit target? Don't save." or "Add this book I bought for 2 in my workspace currency at the thrift store."
 
-Item photos can be attached through supported Claude code-execution uploads or added on the FlipperGenie website. Full instructions: https://www.flippergenie.com/help/connect
+Item photos can be attached through supported Claude code-execution uploads or added on the FlipperGenie website. Step-by-step help is on the website's Connect help page.
 
 ## Privacy and support
 
-The connector reads, updates, and deletes (to Trash) only inside the workspace you connected. It does not publish marketplace listings, send messages, charge buyers, transfer money, buy shipping labels, run scheduled background jobs, or modify user access permissions. Privacy policy: https://www.flippergenie.com/privacy. Support: https://www.flippergenie.com/contact
+The connector reads, updates, and deletes (to Trash) only inside the workspace you connected. It does not publish marketplace listings, send messages, charge buyers, transfer money, buy shipping labels, run scheduled background jobs, or modify user access permissions. The privacy policy and support contact are linked from this plugin's directory listing.
