@@ -58,6 +58,8 @@ Use concise identifying titles: books `Main title – Author`; electronics `Bran
 3. **Send and retain an `idempotencyKey` for the purchase.** On timeout or another uncertain result, check `find_items`. If still uncertain, replay the exact original input and key within 24 hours of the first attempt. If the key is missing or expired, report the uncertainty and stop before sending another write. For a definite validation error, correct the reported input. For an idempotency conflict, check the original request and saved inventory before proceeding.
 4. **Confirm from the result.** Give the user a link from each returned `itemUrl`, the item ID and actual paid price. If they shared photos for the purchase, attach them using the returned item ID and report the outcome separately. Use the returned `missing` fields as a guide if they also ask for enrichment. Save subsequent work to the existing item with `update_item` and the applicable evidence.
 
+For several items or a split lot, show a numbered list first and ask "Save these?" before calling `add_items`.
+
 ## Dimensions, weight and shipping size
 
 When preparing an item for listing, record its dimensions and packed weight as applicable.
