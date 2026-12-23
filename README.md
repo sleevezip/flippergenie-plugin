@@ -5,7 +5,7 @@ FlipperGenie keeps a reseller's secondhand inventory: purchases, stock, listing 
 ## What it does
 
 - **Assesses buys, channels, and offers (`sourcing-assessment`).** Ask "What can I pay for a used Switch game that sells for 35, with 5 in costs and a 12 profit target? Don't save." Uses read-only `assess_purchase` with seller-confirmed totals or breakdowns (including percentage fees), compares selling channels, and checks buyer offer floors without running a market lookup for supplied what-if scenarios or assuming automatic fee schedules.
-- **Values secondhand finds and saves confirmed purchases (`resale-valuation`).** Ask "What is a used Nintendo Switch copy of Zelda: Breath of the Wild worth?" Calls `start_valuation` for comparables searches (eBay sold and active listings, verified local marketplaces from the workspace market profile, and Discogs for music) plus `check_market_prices` once per item for an automated sold/asking range. When you explicitly ask to save a purchase, stores verified specifics, optional purchase forecast data, evidence, and localized listing text.
+- **Values secondhand finds and saves confirmed purchases (`resale-valuation`).** Ask "What is a used Nintendo Switch copy of Zelda: Breath of the Wild worth?" Runs `check_market_prices` once per item for a sold/asking range in your workspace currency with the matching listings, and adds `start_valuation` research (eBay, local marketplaces from the workspace market profile, and Discogs for music) when that evidence is thin. When you explicitly ask to save a purchase, stores the price paid, known facts, and the estimate with its evidence.
 - **Writes marketplace-ready listing copy (`listing-writer`).** Ask to write, rewrite, or tailor copy for your workspace languages and target marketplaces, respecting character caps, condition scales, and policy rules without inventing measurements or claims.
 - **Audits listing quality (`listing-quality-audit`).** Ask whether an ad is good or bad to score drafts or saved items on a 100-point rubric (`audit_listing`), catch policy or filter blockers, and diagnose stalled listings before discounting or boosting.
 - **Reviews unsold stock and markdowns (`inventory-review`).** Ask which items have been listed over 60 days or can take a 10% markdown while still meeting a minimum profit. Runs read-only `review_inventory` with no bulk edits and no automatic per-item lookups.
@@ -24,7 +24,7 @@ Every tool runs strictly inside the single FlipperGenie workspace you authorize 
 
 1. Create a FlipperGenie account and workspace on the FlipperGenie website (this plugin's homepage) and turn on chat access in Settings.
 2. Add this plugin from the Claude plugin directory. Then open the plugin's Connectors tab and connect FlipperGenie. Sign in with your email code and choose Allow.
-3. In a chat, try: "What can I pay for a used Switch game that sells for 35, with 5 in costs and a 12 profit target? Don't save." or "Add this book I bought for 2 in my workspace currency at the thrift store."
+3. In a chat, try: "I'm at a thrift store: a Nikon FE film camera costs 60. Should I buy it to resell?" or "I just bought something to resell. Ask me what it is and what I paid, then add it to my inventory."
 
 Item photos can be attached through supported Claude code-execution uploads or added on the FlipperGenie website. Step-by-step help is on the website's Connect help page.
 
