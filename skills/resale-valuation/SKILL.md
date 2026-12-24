@@ -38,7 +38,7 @@ Never save a listing price in `estResale`. It makes the estimate too high.
 
 A valuation question alone is not permission to save. Don't call `add_items` or `update_item` unless the user asks to add the item or update it.
 
-After answering a valuation question about an unsaved item, end with one short offer to add it. Ask what they paid only if the actual amount is missing, for example "Bought it? Tell me what you paid and I'll add it to your inventory." Skip the offer if the user said not to save. Make it once per item and don't repeat it after a no.
+After answering a valuation question about an unsaved item, end with one short offer to add it. Ask what they paid only if the actual amount is missing, for example "Bought it? Tell me what you paid and I'll add it to your inventory." Skip the offer if the user said not to save. After several price checks, make one offer covering all the items. Don't repeat an offer after a no.
 
 ## Saving an estimate
 
