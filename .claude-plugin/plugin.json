@@ -1,8 +1,8 @@
 {
   "name": "flippergenie",
   "displayName": "FlipperGenie",
-  "version": "1.6.2",
-  "description": "Inventory and bookkeeping for secondhand resellers: assess max buy prices and offers, research resale value, track and review stock, record and reconcile completed sales, and write or audit listing copy.",
+  "version": "1.7.0",
+  "description": "Check resale prices on eBay and Vinted, decide what to pay at the thrift store and track profit. Save finds, manage inventory, write or audit listings and compare completed sales with forecasts.",
   "author": {
     "name": "FlipperGenie",
     "url": "https://www.flippergenie.com/"
@@ -14,7 +14,10 @@
     "inventory",
     "secondhand",
     "valuation",
-    "reselling"
+    "reselling",
+    "thrifting",
+    "price check",
+    "profit"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.flippergenie.com/help/connect",

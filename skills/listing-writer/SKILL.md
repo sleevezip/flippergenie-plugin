@@ -1,6 +1,6 @@
 ---
 name: listing-writer
-description: Write, rewrite, translate, or tailor policy-safe secondhand marketplace listing copy for FlipperGenie and platforms such as eBay, Vinted, Marktplaats, 2dehands, Kleinanzeigen, Leboncoin, Wallapop, Etsy, Depop, or Poshmark. Use when the user asks for standalone listing copy, localized listingText updates, or platform-adapted titles, descriptions, condition notes, and tags. Read-only unless the user explicitly asks to save changes. Hand off price research and purchase entry to resale-valuation, buy ceilings and offers to sourcing-assessment, listing scoring to listing-quality-audit, aged stock markdowns to inventory-review, and completed sales to sale-review. Never publishes listings directly, never runs automation or bots, and never invents measurements, prices, testing results, or authenticity.
+description: Record existing cross-posts and delistings, write, rewrite, translate, or tailor policy-safe secondhand marketplace listing copy for FlipperGenie and platforms such as eBay, Vinted, Marktplaats, 2dehands, Kleinanzeigen, Leboncoin, Wallapop, Etsy, Depop, or Poshmark. Use when the user asks for standalone listing copy, localized listingText updates, or platform-adapted titles, descriptions, condition notes, and tags. Read-only unless the user explicitly asks to save changes. Hand off price research and purchase entry to resale-valuation, buy ceilings and offers to sourcing-assessment, listing scoring to listing-quality-audit, aged stock markdowns to inventory-review, and completed sales to sale-review. Never publishes listings directly, never runs automation or bots, and never invents measurements, prices, testing results, or authenticity.
 ---
 
 # Writing marketplace listings with FlipperGenie
@@ -57,3 +57,8 @@ Drafting or adapting copy in chat is **read-only** unless the user explicitly as
 1. Call `update_item` with `id`, `expectedVersion` (from `get_item`), and **only the changed language(s) and field(s)** inside `changes.listingText` (do not resend unchanged `description` or `conditionNote` during a title-only edit). Ensure every saved `listingText.<BCP47>.title` is ≤60 characters.
 2. Read back `get_item` to confirm the saved fields. Never claim editing the internal `title` updated localized listing titles.
 3. Reply concisely in the user's language, listing any missing facts the user should measure or confirm before posting.
+
+
+## Record actual listing changes
+
+Only when the seller asks to record a listing they already posted or removed, read `get_item`, then use `update_item` with its `expectedVersion`. Send `addListingPlatforms` or `removeListingPlatforms` beside `changes` to preserve other channels. For example, "I also listed it on Vinted" adds only Vinted. Send empty changes if nothing else changed. The single listedPrice applies to the whole item, so ask before replacing it for a channel with a different price. Removing the last channel returns the item to stock and clears its active asking price and date. Verify the result and explain that no external listing has changed.

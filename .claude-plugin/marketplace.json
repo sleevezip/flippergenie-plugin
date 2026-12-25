@@ -8,7 +8,7 @@
     {
       "name": "flippergenie",
       "source": "./",
-      "description": "Inventory and bookkeeping for secondhand resellers: assess max buy prices and offers, research resale value, track and review stock, record and reconcile completed sales, and write or audit listing copy."
+      "description": "Check resale prices on eBay and Vinted, decide what to pay at the thrift store and track profit. Save finds, manage inventory, write or audit listings and compare completed sales with forecasts."
     }
   ]
 }

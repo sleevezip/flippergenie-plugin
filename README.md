@@ -1,6 +1,6 @@
 # FlipperGenie plugin
 
-FlipperGenie keeps a reseller's secondhand inventory: purchases, stock, listing text, sales and profit. This plugin connects Claude to your FlipperGenie workspace and adds six skills for resale valuation, sourcing assessment, localized marketplace listing copy, listing quality audits, unsold inventory reviews, and completed sale reconciliation.
+Check resale prices, decide what to pay at the thrift store and track actual profit after the sale. This plugin connects Claude to your FlipperGenie workspace and adds six skills for resale valuation, sourcing assessment, localized marketplace listing copy, listing quality audits, unsold inventory reviews, and completed sale reconciliation.
 
 ## What it does
 
@@ -15,8 +15,8 @@ FlipperGenie keeps a reseller's secondhand inventory: purchases, stock, listing 
 
 Every tool runs strictly inside the single FlipperGenie workspace you authorize via OAuth:
 
-- **Read & research:** search inventory (`find_items`), view item details and history (`get_item`), assess buy ceilings, channel proceeds, and offer floors (`assess_purchase`), build valuation search links (`start_valuation`), run an automated sold/asking price check from the workspace's monthly allowance (`check_market_prices`), score listings (`audit_listing`), review aged/unlisted stock and safe markdowns (`review_inventory`), review completed sales and forecast error (`review_sales`), summarize totals and profit (`get_summary`), inspect spreadsheet migration drafts (`get_inventory_migration`), and create short-lived private Excel export links (`get_export_link`).
-- **Create, update, and import:** add confirmed purchases with optional purchase forecasts (`add_items`), keep price checks in a named price list without adding inventory (`save_price_checks`), edit item fields (`update_item`), set the workspace's selling countries when the owner names them (`set_selling_countries`), upload and attach item photos (`prepare_item_photo_uploads`, `attach_item_photos`), record already-completed sales with actual total or itemized costs (`record_sale`), and stage/import historical inventory spreadsheets (`inspect_inventory_migration`, `review_inventory_migration`, `import_inventory_migration`).
+- **Read & research:** search inventory (`find_items`), view item details and history (`get_item`), reopen saved price lists and reuse fresh evidence (`get_price_lists`), read personal forecasting defaults (`get_seller_preferences`), estimate fees for confirmed eligible private domestic eBay sales in supported European markets (`estimate_seller_fees`), assess buy ceilings, channel proceeds, and offer floors (`assess_purchase`), build valuation search links (`start_valuation`), run an automated sold/asking price check from the workspace's monthly allowance (`check_market_prices`), score listings (`audit_listing`), review aged/unlisted stock and safe markdowns (`review_inventory`), review completed sales and forecast error (`review_sales`), summarize totals and profit (`get_summary`), inspect spreadsheet migration drafts (`get_inventory_migration`), and create short-lived private Excel export links (`get_export_link`).
+- **Create, update, and import:** save your own sourcing defaults (`set_seller_preferences`), log general expenses (`add_expense`), record completed bundles (`record_bundle_sale`), add confirmed purchases and evenly or unevenly split lots with optional purchase forecasts (`add_items`), keep price checks in a named price list without adding inventory (`save_price_checks`), edit item fields (`update_item`), set the workspace's selling countries when the owner names them (`set_selling_countries`), upload and attach item photos (`prepare_item_photo_uploads`, `attach_item_photos`), record already-completed sales with actual total or itemized costs (`record_sale`), and stage/import historical inventory spreadsheets (`inspect_inventory_migration`, `review_inventory_migration`, `import_inventory_migration`).
 - **Delete items (recoverable Trash):** move an inventory item to Trash (`delete_item`) only when you explicitly confirm deletion. Deleted items are removed from active stock and summaries and can be restored on the FlipperGenie website.
 - **What it never does:** The server never publishes, revises, or delists external marketplace listings, never messages buyers, never charges or transfers payments, never buys or prints shipping labels, never assumes automatic marketplace fee schedules without seller confirmation, never runs scheduled background reviews, and never changes workspace permissions or account access.
 
@@ -24,7 +24,9 @@ Every tool runs strictly inside the single FlipperGenie workspace you authorize 
 
 1. Create a FlipperGenie account and workspace on the FlipperGenie website (this plugin's homepage) and turn on chat access in Settings.
 2. Add this plugin from the Claude plugin directory. Then open the plugin's Connectors tab and connect FlipperGenie. Sign in with your email code and choose Allow.
-3. In a chat, try: "I'm at a thrift store: a Nikon FE film camera costs 60. Should I buy it to resell?" or "I just bought something to resell. Ask me what it is and what I paid, then add it to my inventory."
+3. Try "Resale 35, costs 5, target profit 12. What can I pay? Don’t save." Expect a maximum bid of 18, without using a price check.
+4. For a live find, ask "Should I buy this for 60?" Provide model, condition and costs. Save only after buying, or keep the estimate in a price list.
+5. Next time, try "Open my Saturday Finds list" or "Which three items should I focus on today?"
 
 Item photos can be attached through supported Claude code-execution uploads or added on the FlipperGenie website. Step-by-step help is on the website's Connect help page.
 
