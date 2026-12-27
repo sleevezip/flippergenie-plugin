@@ -1,6 +1,6 @@
 {
   "name": "flippergenie",
-  "description": "FlipperGenie plugin for Claude: resale valuation, sourcing decisions, inventory and sale reviews, and listing tools.",
+  "description": "FlipperGenie plugin for Claude with resale valuation, sourcing decisions, inventory enrichment and reviews, sale reviews, and listing tools.",
   "owner": {
     "name": "FlipperGenie"
   },
@@ -8,7 +8,7 @@
     {
       "name": "flippergenie",
       "source": "./",
-      "description": "Check resale prices on eBay and Vinted, decide what to pay at the thrift store and track profit. Save finds, manage inventory, write or audit listings and compare completed sales with forecasts."
+      "description": "Check resale prices on eBay and Vinted, decide what to pay at the thrift store and track profit. Save finds, manage and enrich inventory, write or audit listings and compare completed sales with forecasts."
     }
   ]
 }

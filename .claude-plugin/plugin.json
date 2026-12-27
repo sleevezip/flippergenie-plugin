@@ -1,8 +1,8 @@
 {
   "name": "flippergenie",
   "displayName": "FlipperGenie",
-  "version": "1.7.0",
-  "description": "Check resale prices on eBay and Vinted, decide what to pay at the thrift store and track profit. Save finds, manage inventory, write or audit listings and compare completed sales with forecasts.",
+  "version": "1.8.0",
+  "description": "Check resale prices on eBay and Vinted, decide what to pay at the thrift store and track profit. Save finds, manage and enrich inventory, write or audit listings and compare completed sales with forecasts.",
   "author": {
     "name": "FlipperGenie",
     "url": "https://www.flippergenie.com/"
