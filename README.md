@@ -28,8 +28,8 @@ Ask Claude Cowork or ChatGPT to schedule enrichment if your client supports sche
 
 ## Setup
 
-1. Create a FlipperGenie account and workspace on the FlipperGenie website (this plugin's homepage) and turn on chat access in Settings.
-2. Add this plugin from the Claude plugin directory. Then open the plugin's Connectors tab and connect FlipperGenie. Sign in with your email code and choose Allow.
+1. Add this plugin from the Claude plugin directory. Then open the plugin's Connectors tab and connect FlipperGenie. You do not need a FlipperGenie account beforehand.
+2. Sign in with the code FlipperGenie emails you. If you are new, this creates your account and you set up your workspace right there. Then choose Allow.
 3. Try "Resale 35, costs 5, target profit 12. What can I pay? Don’t save." Expect a maximum bid of 18, without using a price check.
 4. For a live find, ask "Should I buy this for 60?" Provide model, condition and costs. Save only after buying, or keep the estimate in a price list.
 5. Next time, try "Open my Saturday Finds list" or "Which three items should I focus on today?"
